@@ -121,6 +121,8 @@ body {
 .tag-btn .count {
   font-size: 0.8rem;
   opacity: 0.6;
+  margin-left: 0.2rem;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Main Content Area */
@@ -264,6 +266,8 @@ body {
     width: auto;
     padding: 0.5rem 1rem;
     border-radius: 20px;
+    justify-content: flex-start;
+    gap: 0.1rem;
   }
 
   .tag-btn.active {
