@@ -119,10 +119,22 @@ body {
 }
 
 .tag-btn .count {
-  font-size: 0.8rem;
-  opacity: 0.6;
-  margin-left: 0.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  line-height: 1;
+  opacity: 0.75;
+  margin-left: 0.35rem;
+  padding: 0.18rem 0.45rem;
+  border-radius: 999px;
   font-variant-numeric: tabular-nums;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.tag-btn.active .count {
+  background: rgba(255, 255, 255, 0.22);
+  opacity: 0.95;
 }
 
 /* Main Content Area */
