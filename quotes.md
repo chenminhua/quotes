@@ -1,3 +1,12 @@
+> Look again at that dot. That's here. That's home. That's us. On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was, lived out their lives. The aggregate of our joy and suffering, thousands of confident religions, ideologies, and economic doctrines, every hunter and forager, every hero and coward, every creator and destroyer of civilization, every king and peasant, every young couple in love, every mother and father, hopeful child, inventor and explorer, every teacher of morals, every corrupt politician, every "superstar," every "supreme leader," every saint and sinner in the history of our species lived there--on a mote of dust suspended in a sunbeam.
+
+- **Author**: Carl Sagan
+- **Tags**: science
+- **Link**: https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/
+- **Comments**: 1990 年 2 月 14 日，旅行者一号在距离太阳 60 亿公里远的地方，回望地球，给人类唯一的家园拍下了一张照片，一个淡蓝色的光点，一粒阳光下的尘埃。
+
+---
+
 > Life is what happens when you're busy making other plans.
 
 - **Author**: John Lennon
