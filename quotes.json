@@ -1,0 +1,100 @@
+[
+  {
+    "id": "quote-0",
+    "sequence": 9,
+    "content": "Look again at that dot. That's here. That's home. That's us. On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was, lived out their lives. The aggregate of our joy and suffering, thousands of confident religions, ideologies, and economic doctrines, every hunter and forager, every hero and coward, every creator and destroyer of civilization, every king and peasant, every young couple in love, every mother and father, hopeful child, inventor and explorer, every teacher of morals, every corrupt politician, every \"superstar,\" every \"supreme leader,\" every saint and sinner in the history of our species lived there--on a mote of dust suspended in a sunbeam.",
+    "author": "Carl Sagan",
+    "tags": [
+      "science"
+    ],
+    "link": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
+    "comments": "1990 年 2 月 14 日，旅行者一号在距离太阳 60 亿公里远的地方，回望地球，给人类唯一的家园拍下了一张照片，一个淡蓝色的光点，一粒阳光下的尘埃。"
+  },
+  {
+    "id": "quote-1",
+    "sequence": 8,
+    "content": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "tags": [
+      "life",
+      "song"
+    ],
+    "link": "https://www.youtube.com/watch?v=Lt3IOdDE5iA",
+    "comments": "摘自 John Lennon 1980年发布的 \"Beautiful Boy\"，写给他儿子 Sean 的。列侬在这一年被枪杀。"
+  },
+  {
+    "id": "quote-2",
+    "sequence": 7,
+    "content": "Programmers waste enormous amounts of time thinking about, or worrying about, the speed of noncritical parts of their programs, and these attempts at efficiency actually have a strong negative impact when debugging and maintenance are considered. We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil. Yet we should not pass up our opportunities in that critical 3%.",
+    "author": "Donald Knuth",
+    "tags": [
+      "dev"
+    ],
+    "link": "",
+    "comments": ""
+  },
+  {
+    "id": "quote-3",
+    "sequence": 6,
+    "content": "It's hard to do a really good job on anything you don't think about in the shower.",
+    "author": "Paul Graham",
+    "tags": [],
+    "link": "https://paulgraham.com/top.html",
+    "comments": ""
+  },
+  {
+    "id": "quote-4",
+    "sequence": 5,
+    "content": "The long run is a misleading guide to current affairs. In the long run we are all dead.",
+    "author": "John Maynard Keynes",
+    "tags": [
+      "life",
+      "finance",
+      "politics"
+    ],
+    "link": "https://www.historytoday.com/keynes-long-run",
+    "comments": "出自凯恩斯1923年的《货币改革论》(A Tract on Monetary Reform)。凯恩斯主张政府应该干预经济，解决当前的失业和衰退，而不是等市场自己修复。"
+  },
+  {
+    "id": "quote-5",
+    "sequence": 4,
+    "content": "Everything is amazing and nobody is happy.",
+    "author": "Louis CK",
+    "tags": [
+      "life"
+    ],
+    "link": "https://www.youtube.com/watch?v=kBLkX2VaQs4",
+    "comments": ""
+  },
+  {
+    "id": "quote-6",
+    "sequence": 3,
+    "content": "It is difficult to get a man to understand something, when his salary depends on his not understanding it.",
+    "author": "Unknown",
+    "tags": [],
+    "link": "",
+    "comments": ""
+  },
+  {
+    "id": "quote-7",
+    "sequence": 2,
+    "content": "Ignore what others may be thinking of you because they aren't thinking of you.",
+    "author": "Kevin Kelly",
+    "tags": [
+      "life"
+    ],
+    "link": "",
+    "comments": "摘自 kk 2025年的书 \"Excellent advice for living\""
+  },
+  {
+    "id": "quote-8",
+    "sequence": 1,
+    "content": "You've got to find what you love, and that is as true for work as it is for your lovers. Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work. The only way to do great work is to love what you do. If you haven't found it yet, keep looking and don't settle. As with all matters of the heart, you'll know when you find it and, like any great relationship, it just gets better and better as the years roll on. So keep looking. Don't settle.",
+    "author": "Steve Jobs",
+    "tags": [
+      "motivation"
+    ],
+    "link": "https://www.youtube.com/watch?v=UF8uR6Z6KLc&t=501s",
+    "comments": ""
+  }
+]
